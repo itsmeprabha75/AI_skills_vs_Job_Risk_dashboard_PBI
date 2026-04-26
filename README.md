@@ -165,6 +165,7 @@ The results are for analytical and educational purposes and may not fully reflec
 ## 📬 Connect
 
 - 🔗 LinkedIn: *(https://www.linkedin.com/in/aravintejaprabha75)*
+- link to live Dashboard : https://app.powerbi.com/links/pOA_06vxZq?ctid=bf93bb5e-ecf0-4e3d-be0e-79b5cc527a48&pbi_source=linkShare
 
 
 ---
